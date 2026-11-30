@@ -32,7 +32,8 @@
         "@tootallnate/once": "^2.0.1",
         "webpack-dev-middleware": "^7.4.6",
         "webpack-dev-server": "^5.2.6",
-        "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3"
+        "@pmmmwh/react-refresh-webpack-plugin": "^0.6.3",
+        "svgo@2": "^2.8.4"
     },
     "scripts": {
         "postinstall": "patch-package",
