@@ -1,0 +1,10 @@
+import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-CJNEKhCc.js";import{n as r,r as i}from"./story-utils-DAb8aFDR.js";import{n as a,t as o}from"./data-editor-all-BJ9VFbKt.js";import{f as s,i as c,l,n as u,s as d,u as f}from"./utils-eUl89pUL.js";var p,m,h,g;function _(){return(_=t((()=>{p=e(n(),1),a(),f(),i(),m={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>p.createElement(r,null,p.createElement(u,{title:`Row selections`,description:p.createElement(c,null,`You can enable row selections by setting `,p.createElement(d,null,`rowSelect`),` prop to`,` `,p.createElement(d,null,`multi`),` for multi-selection or `,p.createElement(d,null,`single`),` for single-selection. The row marker behavior and appearance can be controlled via the`,` `,p.createElement(d,null,`rowMarkers`),` prop.`)},p.createElement(e,null)))]},h=e=>{let{cols:t,getCellContent:n}=s(30);return p.createElement(o,{...l,rowSelect:e.rowSelect,rowSelectionMode:e.rowSelectionMode,getCellContent:n,rowMarkers:{kind:e.rowMarkersKind,checkboxStyle:e.rowMarkersCheckboxStyle},columns:t,rows:400})},h.args={rowSelect:`single`,rowSelectionMode:`auto`,rowMarkersKind:`checkbox-visible`,rowMarkersCheckboxStyle:`circle`},h.argTypes={rowSelect:{control:{type:`select`},options:[`none`,`single`,`multi`]},rowSelectionMode:{control:{type:`select`},options:[`auto`,`multi`]},rowMarkersKind:{control:{type:`select`},options:[`both`,`checkbox`,`number`,`none`,`clickable-number`,`checkbox-visible`]},rowMarkersCheckboxStyle:{control:{type:`select`},options:[`square`,`circle`]}},g=[`RowSelections`],h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`p => {
+  const {
+    cols,
+    getCellContent
+  } = useMockDataGenerator(30);
+  return <DataEditor {...defaultProps} rowSelect={p.rowSelect} rowSelectionMode={p.rowSelectionMode} getCellContent={getCellContent} rowMarkers={{
+    kind: p.rowMarkersKind,
+    checkboxStyle: p.rowMarkersCheckboxStyle
+  }} columns={cols} rows={400} />;
+}`,...h.parameters?.docs?.source}}}})))()}_();export{h as RowSelections,g as __namedExportsOrder,m as default};

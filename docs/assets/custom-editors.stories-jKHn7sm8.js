@@ -1,0 +1,11 @@
+import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-CJNEKhCc.js";import{n as r,r as i}from"./story-utils-DAb8aFDR.js";import{_ as a,f as o}from"./styles-B3jdwcj8.js";import{n as s,t as c}from"./data-editor-all-BJ9VFbKt.js";import{f as l,i as u,l as d,n as f,s as p,u as m}from"./utils-eUl89pUL.js";var h,g,_,v,y,b;function x(){return(x=t((()=>{h=e(n(),1),s(),m(),i(),a(),g={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>h.createElement(r,null,h.createElement(f,{title:`Custom Editors`,description:h.createElement(u,null,`The `,h.createElement(p,null,`provideEditor`),` callback allows you to provide a custom editor for a cell. In this example, cells in the first column get a custom editor.`)},h.createElement(e,null)))]},_=e=>{let{value:t,onFinishedEditing:n}=e,[r,i]=h.useState(t.data);return h.createElement(`div`,{style:{width:`100%`,height:`100%`}},`Type something:`,h.createElement(`input`,{style:{width:`100%`,height:`100%`,boxSizing:`border-box`,border:`2px solid #666`,background:`#333`,color:`white`,padding:`0 8px`},value:r,onChange:e=>i(e.target.value),onBlur:()=>n({...t,data:r})}))},_.displayName=`CustomEditor`,v=e=>{if(e.location?.[0]===0)return e=>h.createElement(_,e)},y=()=>{let{cols:e,getCellContent:t,setCellValue:n}=l(10,!1);return h.createElement(c,{...d,getCellContent:t,columns:e,rows:20,onCellEdited:(e,t)=>{t.kind===o.Text&&n(e,t)},provideEditor:v})},y.displayName=`CustomEditors`,b=[`CustomEditors`],y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`() => {
+  const {
+    cols,
+    getCellContent,
+    setCellValue
+  } = useMockDataGenerator(10, false);
+  return <DataEditor {...defaultProps} getCellContent={getCellContent} columns={cols} rows={20} onCellEdited={(cell, newValue) => {
+    if (newValue.kind !== GridCellKind.Text) return;
+    setCellValue(cell, newValue);
+  }} provideEditor={provideEditor as ProvideEditorCallback<any>} />;
+}`,...y.parameters?.docs?.source}}}})))()}x();export{y as CustomEditors,b as __namedExportsOrder,g as default};

@@ -1,0 +1,7 @@
+import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-CJNEKhCc.js";import{n as r,r as i}from"./story-utils-DAb8aFDR.js";import{n as a,t as o}from"./data-editor-all-BJ9VFbKt.js";import{a as s,f as c,i as l,l as u,n as d,o as f,s as p,u as m}from"./utils-eUl89pUL.js";var h,g,_,v;function y(){return(y=t((()=>{h=e(n(),1),a(),m(),i(),g={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>h.createElement(r,null,h.createElement(d,{title:`Multi select columns`,description:h.createElement(h.Fragment,null,h.createElement(l,null,`You can select multiple columns by using the `,h.createElement(p,null,`selectedColumns`),` and`,` `,h.createElement(p,null,`onSelectedColumnsChange`),` props`),h.createElement(f,null,`Here you can multi select columns by using `,h.createElement(s,null,`Ctrl`),` (on Windows) or`,` `,h.createElement(s,null,`⌘`),` (on Mac)`))},h.createElement(e,null)))]},_=()=>{let{cols:e,getCellContent:t}=c(100);return h.createElement(o,{...u,getCellContent:t,rowMarkers:`both`,columns:e,rows:1e5})},v=[`MultiSelectColumns`],_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`() => {
+  const {
+    cols,
+    getCellContent
+  } = useMockDataGenerator(100);
+  return <DataEditor {...defaultProps} getCellContent={getCellContent} rowMarkers="both" columns={cols} rows={100_000} />;
+}`,..._.parameters?.docs?.source}}}})))()}y();export{_ as MultiSelectColumns,v as __namedExportsOrder,g as default};

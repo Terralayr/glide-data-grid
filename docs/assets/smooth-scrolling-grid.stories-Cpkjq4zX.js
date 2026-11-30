@@ -1,0 +1,7 @@
+import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-CJNEKhCc.js";import{n as r,r as i}from"./story-utils-DAb8aFDR.js";import{n as a,t as o}from"./data-editor-all-BJ9VFbKt.js";import{f as s,i as c,l,n as u,s as d,u as f}from"./utils-eUl89pUL.js";var p,m,h,g;function _(){return(_=t((()=>{p=e(n(),1),a(),f(),i(),m={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>p.createElement(r,null,p.createElement(u,{title:`Smooth scrolling`,description:p.createElement(c,null,`You can enable smooth scrolling with the `,p.createElement(d,null,`smoothScrollX`),` and`,` `,p.createElement(d,null,`smoothScrollY`),` props. Disabling smooth scrolling can dramatically increase performance and improve visual stability during rapid scrolling.`)},p.createElement(e,null)))]},h=e=>{let{cols:t,getCellContent:n}=s(30);return p.createElement(o,{...l,smoothScrollX:e.smoothScrollX,smoothScrollY:e.smoothScrollY,getCellContent:n,columns:t,rows:1e4})},h.args={smoothScrollX:!1,smoothScrollY:!1},g=[`SmoothScrollingGrid`],h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`p => {
+  const {
+    cols,
+    getCellContent
+  } = useMockDataGenerator(30);
+  return <DataEditor {...defaultProps} smoothScrollX={p.smoothScrollX} smoothScrollY={p.smoothScrollY} getCellContent={getCellContent} columns={cols} rows={10_000} />;
+}`,...h.parameters?.docs?.source}}}})))()}_();export{h as SmoothScrollingGrid,g as __namedExportsOrder,m as default};

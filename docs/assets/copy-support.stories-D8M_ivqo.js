@@ -1,0 +1,9 @@
+import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-CJNEKhCc.js";import{n as r,r as i}from"./story-utils-DAb8aFDR.js";import{n as a,t as o}from"./data-editor-all-BJ9VFbKt.js";import{f as s,i as c,l,n as u,o as d,s as f,u as p}from"./utils-eUl89pUL.js";var m,h,g,_;function v(){return(v=t((()=>{m=e(n(),1),a(),p(),i(),h={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>m.createElement(r,null,m.createElement(u,{title:`Copy support`,description:m.createElement(m.Fragment,null,m.createElement(c,null,`Large amounts of data can be copied and customized using`,` `,m.createElement(f,null,`getCellsForSelection`),`.`),m.createElement(d,null,`The data is copied into a format ready to be pasted into Excel or Google Sheets`),m.createElement(`textarea`,{placeholder:`Copy something below and paste it here...`,style:{width:`100%`,marginBottom:20,borderRadius:9,minHeight:200,padding:10}}))},m.createElement(e,null)))]},g=()=>{let{cols:e,getCellContent:t,onColumnResize:n,setCellValue:r}=s(10,!1);return m.createElement(o,{...l,getCellContent:t,rowMarkers:`both`,columns:e,onCellEdited:r,onColumnResize:n,rows:400})},_=[`CopySupport`],g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`() => {
+  const {
+    cols,
+    getCellContent,
+    onColumnResize,
+    setCellValue
+  } = useMockDataGenerator(10, false);
+  return <DataEditor {...defaultProps} getCellContent={getCellContent} rowMarkers="both" columns={cols} onCellEdited={setCellValue} onColumnResize={onColumnResize} rows={400} />;
+}`,...g.parameters?.docs?.source}}}})))()}v();export{g as CopySupport,_ as __namedExportsOrder,h as default};
