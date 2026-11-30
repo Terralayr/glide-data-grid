@@ -1,7 +1,0 @@
-import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-CJNEKhCc.js";import{n as r,r as i}from"./story-utils-DAb8aFDR.js";import{n as a,t as o}from"./data-editor-all-BJ9VFbKt.js";import{f as s,i as c,l,n as u,s as d,u as f}from"./utils-eUl89pUL.js";var p,m,h,g;function _(){return(_=t((()=>{p=e(n(),1),a(),f(),i(),m={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>p.createElement(r,null,p.createElement(u,{title:`Prevent Diagonal Scroll`,description:p.createElement(p.Fragment,null,p.createElement(c,null,`Diagonal scrolling can be prevented by setting`,` `,p.createElement(d,null,`preventDiagonalScrolling`),`.`))},p.createElement(e,null)))]},h=()=>{let{cols:e,getCellContent:t}=s(200);return p.createElement(o,{...l,getCellContent:t,columns:e,preventDiagonalScrolling:!0,rows:5e3})},g=[`PreventDiagonalScroll`],h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`() => {
-  const {
-    cols,
-    getCellContent
-  } = useMockDataGenerator(200);
-  return <DataEditor {...defaultProps} getCellContent={getCellContent} columns={cols} preventDiagonalScrolling={true} rows={5000} />;
-}`,...h.parameters?.docs?.source}}}})))()}_();export{h as PreventDiagonalScroll,g as __namedExportsOrder,m as default};

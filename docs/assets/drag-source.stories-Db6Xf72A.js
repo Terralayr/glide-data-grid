@@ -1,0 +1,10 @@
+import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-YCuYhQu5.js";import{n as r,r as i}from"./story-utils-CKvEjKPb.js";import{n as a,t as o}from"./data-editor-all-Snj9UWfm.js";import{f as s,i as c,l,n as u,s as d,u as f}from"./utils-O6PV-Z74.js";var p,m,h,g;function _(){return(_=t((()=>{p=e(n(),1),a(),f(),i(),m={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>p.createElement(r,null,p.createElement(u,{title:`Drag source`,description:p.createElement(p.Fragment,null,p.createElement(c,null,`Setting the `,p.createElement(d,null,`isDraggable`),` prop can allow for more granular control over what is draggable in the grid via HTML drag and drop.`))},p.createElement(e,null)))]},h=e=>{let{cols:t,getCellContent:n,onColumnResize:r}=s(200);return p.createElement(o,{...l,getCellContent:n,columns:t,rowMarkers:`both`,rows:5e3,onRowMoved:(e,t)=>window.alert(`Moved row ${e} to ${t}`),onColumnMoved:(e,t)=>window.alert(`Moved col ${e} to ${t}`),onColumnResize:r,isDraggable:e.isDraggable,onDragStart:e=>{e.setData(`text/plain`,`Drag data here!`)}})},h.argTypes={isDraggable:{control:{type:`select`},options:[!0,!1,`cell`,`header`]}},h.args={isDraggable:!1},g=[`DragSource`],h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`p => {
+  const {
+    cols,
+    getCellContent,
+    onColumnResize
+  } = useMockDataGenerator(200);
+  return <DataEditor {...defaultProps} getCellContent={getCellContent} columns={cols} rowMarkers="both" rows={5000} onRowMoved={(s, e) => window.alert(\`Moved row \${s} to \${e}\`)} onColumnMoved={(s, e) => window.alert(\`Moved col \${s} to \${e}\`)} onColumnResize={onColumnResize} isDraggable={p.isDraggable} onDragStart={e => {
+    e.setData("text/plain", "Drag data here!");
+  }} />;
+}`,...h.parameters?.docs?.source}}}})))()}_();export{h as DragSource,g as __namedExportsOrder,m as default};

@@ -1,7 +1,0 @@
-import{a as e,n as t}from"./rolldown-runtime-sJBDdmOt.js";import{f as n}from"./iframe-CJNEKhCc.js";import{n as r,r as i}from"./story-utils-DAb8aFDR.js";import{n as a,t as o}from"./data-editor-all-BJ9VFbKt.js";import{f as s,i as c,l,n as u,s as d,u as f}from"./utils-eUl89pUL.js";var p,m,h,g;function _(){return(_=t((()=>{p=e(n(),1),a(),f(),i(),m={title:`Glide-Data-Grid/DataEditor Demos`,decorators:[e=>p.createElement(r,null,p.createElement(u,{title:`Uneven Rows`,description:p.createElement(c,null,`Rows can be made uneven by passing a callback to the `,p.createElement(d,null,`rowHeight`),` prop`)},p.createElement(e,null)))]},h=()=>{let{cols:e,getCellContent:t}=s(6);return p.createElement(o,{...l,rowHeight:e=>e%3==0?30:e%2?50:60,getCellContent:t,columns:e,rows:1e3})},g=[`UnevenRows`],h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`() => {
-  const {
-    cols,
-    getCellContent
-  } = useMockDataGenerator(6);
-  return <DataEditor {...defaultProps} rowHeight={r => r % 3 === 0 ? 30 : r % 2 ? 50 : 60} getCellContent={getCellContent} columns={cols} rows={1000} />;
-}`,...h.parameters?.docs?.source}}}})))()}_();export{h as UnevenRows,g as __namedExportsOrder,m as default};
